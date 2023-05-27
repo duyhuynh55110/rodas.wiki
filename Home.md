@@ -15,4 +15,5 @@ https://github.com/duyhuynh55110/rodas/wiki/01.-How-to-run-project
 ### 4. Use Postman to test API
 https://github.com/duyhuynh55110/rodas/wiki/02.-How-to-use-API-by-Postman
 
-
+### 4. Command usually use in this project
+https://github.com/duyhuynh55110/rodas/wiki/03.-Support-command
