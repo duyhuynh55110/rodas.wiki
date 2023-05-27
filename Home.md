@@ -5,8 +5,8 @@
 - Integrate Docker with Laravel project
 - Manage task by Jira(must login email duyhuynh55110@gmail) [Here](https://duyhuynh55110.atlassian.net/jira/software/projects/RODAS/boards/1)
 
-1. Database docs:
+1. Database docs: <br>
 https://drive.google.com/drive/folders/1ScFsner-k1loM4h7hNYPG2soBjDpaJBp?usp=sharing
 
-2. Postman docs: 
+2. Postman docs: <br>
 https://drive.google.com/drive/folders/1tDvN1U9L-FTXLlBY78yJ3cUaZzYEbp1b?usp=sharing
